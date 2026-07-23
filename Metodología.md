@@ -11,6 +11,7 @@
 
 ## **Una vez comprobado el funcionamiento de los componentes, se adquirieron los materiales restantes, entre ellos el sensor de pH, materiales filtrantes y los elementos necesarios para la construcción del prototipo. Después de realizar las respectivas pruebas y calibraciones, cada componente fue integrado al sistema de filtración y automatización.**
 <img width="1600" height="1200" alt="WhatsApp Image 2026-07-23 at 12 22 25 PM" src="https://github.com/user-attachments/assets/72d6fdc4-61ea-4b47-bece-4eb6a774826f" />
+<img width="900" height="1600" alt="WhatsApp Image 2026-07-23 at 4 50 32 PM" src="https://github.com/user-attachments/assets/829d004e-c45f-4d37-9440-bd7b171b801a" />
 
 <img width="1200" height="1600" alt="WhatsApp Image 2026-07-23 at 6 18 11 PM (2)" src="https://github.com/user-attachments/assets/d5e00ce2-2b78-488d-824b-04f31c2cddd0" />
 <img width="960" height="1280" alt="WhatsApp Image 2026-07-23 at 6 18 11 PM (1)" src="https://github.com/user-attachments/assets/2a629c2a-7e53-4c82-b5cd-e331e9a12bd8" />
