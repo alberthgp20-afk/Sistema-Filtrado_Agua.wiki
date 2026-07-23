@@ -7,3 +7,9 @@ Durante el recorrido del agua por el sistema, los sensores instalados realizan m
 Toda la información obtenida por los sensores es enviada al ESP32, el cual procesa los datos y los muestra en la pantalla instalada en el prototipo. Esto permite al usuario realizar un seguimiento del estado del agua durante el proceso de tratamiento.
 
 Finalmente, el agua filtrada llega al recipiente de salida, donde puede observarse el resultado del proceso realizado por el sistema. El prototipo fue diseñado con fines académicos y experimentales, permitiendo demostrar el funcionamiento de un sistema automatizado de monitoreo y tratamiento de agua que puede servir como base para futuros desarrollos orientados a comunidades rurales.
+
+
+<img width="311" height="874" alt="Diagrama_Flujo" src="https://github.com/user-attachments/assets/cb6af9a4-fb3e-4792-a404-f4d03110f2b0" />
+
+<img width="294" height="751" alt="Diagrama_Flujo_Tecnologico drawio" src="https://github.com/user-attachments/assets/69360cd0-a291-40b7-a88c-3e5f79751f79" />
+
