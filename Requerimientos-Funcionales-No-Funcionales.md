@@ -1,4 +1,4 @@
-##Requerimientos Funcionales
+
 # Requerimientos Funcionales
 
 ## RF-01. Captación de agua
