@@ -1,17 +1,12 @@
 
+_**Prototipo automatizado de tratamiento de agua para aljibes rurales**_
 
 
 
-
-
-Prototipo automatizado de tratamiento de agua para aljibes rurales
-
-
-
-Luisa Fernanda Peralta Vera 
-John Darwin Chaparro Landaeta 
-Albert Guzmán Palma
-Manuel Alejandro Merchán Vargas
+* Luisa Fernanda Peralta Vera 
+* John Darwin Chaparro Landaeta 
+* Albert Guzmán Palma
+* Manuel Alejandro Merchán Vargas
 
 
 
@@ -20,12 +15,12 @@ Manuel Alejandro Merchán Vargas
 
 
 
-Universidad Nacional de Colombia
-Facultad de Ingeniería Electrónica
-sede Bogotá 
-2026
+_Universidad Nacional de Colombia_
+_Facultad de Ingeniería Electrónica_
+_sede Bogotá _
+_2026_
 
-## ### 
-***
+
+
 
 
