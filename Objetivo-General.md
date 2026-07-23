@@ -1,0 +1,1 @@
+Desarrollar un prototipo automatizado para el tratamiento del agua en aljibes rurales mediante la integración de un sistema de filtración, sensores de monitoreo (pH, turbidez, TDS y nivel de agua) y un sistema de automatización, con el fin de contribuir al mejoramiento de la calidad del agua.
