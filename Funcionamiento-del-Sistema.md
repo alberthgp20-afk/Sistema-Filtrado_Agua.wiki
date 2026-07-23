@@ -10,6 +10,11 @@ Finalmente, el agua filtrada llega al recipiente de salida, donde puede observar
 
 
 <img width="311" height="874" alt="Diagrama_Flujo" src="https://github.com/user-attachments/assets/cb6af9a4-fb3e-4792-a404-f4d03110f2b0" />
-                                         
-        <img width="294" height="751" alt="Diagrama_Flujo_Tecnologico drawio" src="https://github.com/user-attachments/assets/69360cd0-a291-40b7-a88c-3e5f79751f79" />
+
+
+
+
+
+<img width="294" height="751" alt="Diagrama_Flujo_Tecnologico drawio" src="https://github.com/user-attachments/assets/3b177ef1-2671-43ec-a013-c79682188172" />
+
 
