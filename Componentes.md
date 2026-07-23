@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment-->
 Componente | Función
 -- | --
 ESP32 | Control principal del sistema.
@@ -11,6 +11,6 @@ Bombas | Transporte del agua.
 Pantalla | Visualización de datos.
 Material filtrante | Purificación del agua.
 
-</body></html><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
